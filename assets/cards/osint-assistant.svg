@@ -43,7 +43,7 @@
 <text x="103.33" y="598" font-family="GS,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="15" fill="#141824" text-anchor="middle">97</text>
 <rect x="176.66666666666666" y="571" width="1" height="26" fill="#141824" opacity="0.12"/>
 <text x="250" y="579" font-family="GM,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="500" font-size="9.5" fill="#6b7385" text-anchor="middle" letter-spacing="1.2">FORKS</text>
-<text x="250" y="598" font-family="GS,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="15" fill="#141824" text-anchor="middle">20</text>
+<text x="250" y="598" font-family="GS,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="15" fill="#141824" text-anchor="middle">19</text>
 <rect x="323.3333333333333" y="571" width="1" height="26" fill="#141824" opacity="0.12"/>
 <text x="396.67" y="579" font-family="GM,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="500" font-size="9.5" fill="#6b7385" text-anchor="middle" letter-spacing="1.2">LANGUAGE</text>
 <text x="396.67" y="598" font-family="GS,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="15" fill="#141824" text-anchor="middle">Python</text>
